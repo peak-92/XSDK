@@ -2,6 +2,7 @@
 
 This repository contains a cross-platform Unity native plugin that provides a login overlay matching the provided design mock. The plugin ships with platform-specific UI implementations (Swift on iOS and Java on Android) and a Unity C# bridge for easy integration.
 
+
 ## Features
 
 - Semi-transparent overlay that anchors to the top of the game view while leaving the Unity scene visible underneath.
